@@ -37,7 +37,7 @@
 | Kategori | Teknologi |
 |-----------|------------|
 | Bahasa Pemrograman | Python 3.12 |
-| Library | pandas, numpy, matplotlib, seaborn, scikit-learn, xgboost |
+| Library | pandas, numpy |
 | Analisis Manual | Microsoft Excel (Overview.xlsx) |
 | Dokumentasi | GitHub (README.md) |
 
